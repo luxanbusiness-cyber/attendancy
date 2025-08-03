@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ATTendancy | Soluciones Empresariales AT&T</title>
+  <style>
+    :root {
+      --primary:#0059b2; /* azul corporativo parecido a AT&T */
+      --accent:#00a8ff;
+      --radius:12px;
+      font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{line-height:1.5;color:#222;background:#f5f7fa;}
+    .container{max-width:1100px;margin:0 auto;padding:1rem;}
+    header{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;}
+    .logo{font-weight:700;font-size:1.25rem;display:flex;gap:.5rem;align-items:center;}
+    nav a{margin-left:1rem;text-decoration:none;color:#333;font-weight:500;}
+    .hero{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;margin:2rem 0;}
+    .hero-text{flex:1;min-width:280px;}
+    .hero-text h1{font-size:2.2rem;margin-bottom:.5rem;}
+    .hero-text p{margin-bottom:1rem;font-size:1rem;}
+    .btn{display:inline-block;padding:.75rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;}
+    .btn-primary{background:var(--primary);color:#fff;}
+    .btn-outline{border:2px solid var(--primary);color:var(--primary);}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin:2rem 0;}
+    .card{background:#fff;border-radius:12px;padding:1rem;box-shadow:0 8px 24px rgba(0,0,0,0.05);}
+    .contact{background:#fff;border-radius:12px;padding:1.5rem;box-shadow:0 12px 32px rgba(0,0,0,0.07);margin:2rem 0;}
+    footer{margin-top:3rem;text-align:center;font-size:.85rem;color:#555;}
+    .badge{background:var(--accent);color:#fff;padding:4px 10px;border-radius:999px;font-size:.6rem;display:inline-block;margin-bottom:.5rem;}
+    .small{font-size:.9rem;color:#555;margin-top:.25rem;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <!-- aquí va logo AT&T + ATTendancy -->
+        <div>🔗 ATTendancy</div>
+        <div style="font-size:.75rem;color:#666;">Colaboración con AT&T Negocios</div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <div class="badge">Soluciones Empresariales</div>
+        <h1>Conecta con tus sueños. Lleva tu empresa al siguiente nivel.</h1>
+        <p>ATTendancy, en colaboración con AT&T México, te acompaña con atención personalizada, renovaciones, líneas adicionales y soporte sin fricciones. Deja que el éxito hable por ti.</p>
+        <a href="#contacto" class="btn btn-primary">Solicita atención</a>
+        <a href="https://wa.me/52XXXXXXXXXX" class="btn btn-outline" style="margin-left:.5rem;">Habla por WhatsApp</a>
+      </div>
+      <div style="flex:1;min-width:280px;">
+        <!-- imagen ilustrativa o avatar de Cesia / ejecutiva -->
+        <div style="background:#e8f0fc;border-radius:12px;height:240px;display:flex;align-items:center;justify-content:center;font-size:.9rem;color:#555;">
+          Imagen / Video Promocional
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Qué hacemos</h2>
+      <div class="features">
+        <div class="card">
+          <h3>Renovaciones</h3>
+          <p>Actualiza tus líneas con mejores planes y mayor conectividad sin perder continuidad.</p>
+        </div>
+        <div class="card">
+          <h3>Adición de líneas</h3>
+          <p>Escala tu operación con facilidad. Nuevas líneas empresariales integradas a tus necesidades.</p>
+        </div>
+        <div class="card">
+          <h3>Soporte y seguimiento</h3>
+          <p>Antes de vender, escuchamos. Encuestas de satisfacción y atención proactiva para fidelizar.</p>
+        </div>
+        <div class="card">
+          <h3>Consultoría personalizada</h3>
+          <p>Video llamada, WhatsApp o correo: analizamos tu caso y te conectamos con un consultor empresarial.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <h2>Beneficios clave</h2>
+      <div class="features">
+        <div class="card">
+          <strong>Atención prioritaria</strong>
+          <p>Un único punto de contacto sin pasar por call center tradicional.</p>
+        </div>
+        <div class="card">
+          <strong>Encuesta antes de la propuesta</strong>
+          <p>El cliente se siente escuchado antes de recibir recomendaciones.</p>
+        </div>
+        <div class="card">
+          <strong>Promociones exclusivas</strong>
+          <p>Acceso a ofertas que impulsan tu conectividad y ahorro.</p>
+        </div>
+        <div class="card">
+          <strong>Adaptado a tu empresa</strong>
+          <p>Planes y renovaciones con análisis previo de uso y necesidades.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <h2>Contáctanos</h2>
+      <p class="small">Llena el formulario o elige tu canal preferido. Un consultor empresarial te contactará para entender tu caso.</p>
+      <form action="#" onsubmit="alert('Aquí conectas con backend o integras servicio de email/CRM'); return false;">
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;">
+          <div style="flex:1;min-width:200px;">
+            <label>Nombre completo</label><br/>
+            <input type="text" required style="width:100%;padding:.5rem;border:1px solid #ccc;border-radius:6px;" />
+          </div>
+          <div style="flex:1;min-width:200px;">
+            <label>Empresa</label><br/>
+            <input type="text" required style="width:100%;padding:.5rem;border:1px solid #ccc;border-radius:6px;" />
+          </div>
+          <div style="flex:1;min-width:200px;">
+            <label>Correo</label><br/>
+            <input type="email" required style="width:100%;padding:.5rem;border:1px solid #ccc;border-radius:6px;" />
+          </div>
+          <div style="flex:1;min-width:200px;">
+            <label>Teléfono / WhatsApp</label><br/>
+            <input type="tel" required style="width:100%;padding:.5rem;border:1px solid #ccc;border-radius:6px;" />
+          </div>
+        </div>
+        <div style="margin-top:1rem;">
+          <label>Mensaje / ¿En qué te podemos ayudar?</label><br/>
+          <textarea required style="width:100%;padding:.5rem;border:1px solid #ccc;border-radius:6px;" rows="4"></textarea>
+        </div>
+        <div style="margin-top:1rem;">
+          <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+        </div>
+      </form>
+      <p class="small" style="margin-top:1rem;">También puedes escribir por WhatsApp: <a href="https://wa.me/52XXXXXXXXXX">Enviar mensaje</a></p>
+    </section>
+
+    <footer>
+      <div>© 2025 ATTendancy / AT&T México. “Conecta con tus sueños siendo parte de nuestra red.”</div>
+      <div class="small">Compartir edición: invita a tu equipo a editar desde Google Sites o comparte este repositorio.</div>
+    </footer>
+  </div>
+</body>
+</html>
